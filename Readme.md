@@ -1,6 +1,6 @@
 All rules are the same, in order to use AI in HK.
 
-# shadowsocks
+# shadowsockets
 .conf file
 
 # Clash
